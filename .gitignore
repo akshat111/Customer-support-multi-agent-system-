@@ -1,0 +1,50 @@
+# ── Python ───────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual Environment ───────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Environment / Secrets ─────────────────
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+
+# ── Byte-compiled / dist ─────────────────
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Pytest / Testing ─────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Node / Frontend ───────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+.pnp
+.pnp.js
+
+# ── IDE / Editor ──────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── LangChain / LangGraph cache ──────────
+.langchain.db
+langchain_cache/
